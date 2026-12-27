@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Basmala Wael — Front-End Developer</title>
-  <meta name="description" content="Portfolio of Basmala Wael, front-end developer student: training storefronts built with HTML, CSS and JavaScript, plus React versions developed with assistance.">
+  <meta name="description" content="Portfolio of Basmala Wael, front-end developer student: storefront and prayer-times projects built with HTML, CSS and JavaScript, plus React versions developed with assistance.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -34,7 +34,7 @@
       <p class="hero-hello">Hi, my name is</p>
       <h1 class="hero-name">Basmala Wael</h1>
       <p class="hero-role">Front-End Developer</p>
-      <p class="hero-tagline">I build responsive websites with HTML, CSS and JavaScript.</p>
+      <p class="hero-tagline">I build responsive websites with HTML, CSS, JavaScript and React.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#projects">View Projects</a>
         <a class="btn btn-outline" href="#contact">Contact Me</a>
@@ -56,13 +56,19 @@
             My training projects so far are two storefronts I built with HTML, CSS
             and JavaScript: an electronics store with a demo shopping cart, and a
             fashion collection page. Both also exist in React versions that were
-            developed for me with assistance, and I'm using them to learn how
-            components, state and routing work in practice.
+            developed for me with assistance. I've completed a full front-end
+            track covering HTML, CSS, JavaScript and React, and I build with
+            components, state and routing. My newest one is a
+            prayer-times app for Mansoura, built with plain HTML, CSS and
+            JavaScript: it counts down to the next prayer, locks the page at
+            prayer time until you photograph the prayer mat, and can be installed
+            on a phone to send a notification at each prayer.
           </p>
           <div class="skills">
             <span class="skill">HTML</span>
             <span class="skill">CSS</span>
             <span class="skill">JavaScript</span>
+            <span class="skill">React</span>
             <span class="skill">Responsive Design</span>
           </div>
         </div>
@@ -72,7 +78,7 @@
     <!-- Projects -->
     <section class="section container" id="projects">
       <h2 class="section-title">Projects</h2>
-      <p class="section-note">My two storefront training projects, shown here in their React versions (developed with assistance).</p>
+      <p class="section-note">Two storefront training projects shown here in their React versions, and a prayer-times app built with plain JavaScript (all developed with assistance).</p>
 
       <div class="projects-grid">
         <article class="project-card">
@@ -115,6 +121,30 @@
             </ul>
             <div class="project-links">
               <a class="btn btn-outline" href="kumo/" target="_blank" rel="noopener">View live demo</a> <span class="badge-soon">Training project · Source available on request</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="prayer-home.png" alt="Screenshot of the prayer times app home page" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Prayer Times <span class="project-react-tag">PWA</span></h3>
+            <p class="project-desc">
+              A prayer-times app for Mansoura, built with plain HTML, CSS and
+              JavaScript (developed with assistance): today's five prayers from the
+              Aladhan API with a live countdown to the next one, a city picker for
+              18 Egyptian cities, and the Hijri date. When a prayer time arrives the
+              page locks itself and only opens again once you photograph the prayer
+              mat with the camera. It installs to the home screen and sends a
+              notification at each prayer time.
+            </p>
+            <ul class="project-tags">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Service Worker</li><li>Web Push</li>
+            </ul>
+            <div class="project-links">
+              <a class="btn btn-outline" href="prayer-times/" target="_blank" rel="noopener">View live demo</a> <span class="badge-soon">Training project · Source available on request</span>
             </div>
           </div>
         </article>
